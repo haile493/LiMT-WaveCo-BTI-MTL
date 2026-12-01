@@ -1,0 +1,44 @@
+# Python byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints and large weights (hosted via GitHub Releases)
+checkpoints/*.pth
+checkpoints/*.pt
+*.pth
+*.pt
+
+# Medical Image Datasets (Large NIfTI volumes & extracted PNG slices)
+data/LiMT Dataset/
+data/LiMT_Slices/
+*.nii
+*.nii.gz
+
+# Generated outputs & logs
+results/*.npz
+results/*.png
+logs/
+
+# Environments & virtualenvs
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Testing & caches
+.pytest_cache/
+.mypy_cache/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+build/
+dist/
+*.egg-info/

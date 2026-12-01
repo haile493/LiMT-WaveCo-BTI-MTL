@@ -1,0 +1,8 @@
+Method,Liver Dice,Liver Jaccard,Tumor Dice,Tumor Jaccard,Cls Acc,Cls Macro F1
+Swin Transformer (LiMT Paper),96.64,92.35,50.44,35.83,-,-
+V-Net (LiMT Paper),96.43,91.87,54.8,36.15,-,-
+3D U-Net (LiMT Paper),96.48,92.19,55.91,38.78,-,-
+nn-UNet (LiMT Paper),97.03,93.28,58.8,40.73,-,-
+Multi-Task [Chen et al.] (LiMT Paper),97.03,93.28,60.04,43.58,75.83,53.4
+WeakMedSAM Synergy Ensemble (Prev Baseline),94.24,89.39,47.69,35.4,-,-
+"WaveCo-BTI-MTL (Ours, Val-Calibrated)",94.62,89.95,57.41,44.86,67.33,58.92
