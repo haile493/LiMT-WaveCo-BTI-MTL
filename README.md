@@ -10,10 +10,6 @@ Official PyTorch implementation of **WaveCo-BTI-MTL**, a bidirectional uncertain
 
 ## Architecture Overview
 
-<p align="center">
-  <img src="docs/figures/fig2_waveco_bti_mtl_framework.png" width="92%" alt="WaveCo-BTI-MTL Architecture">
-</p>
-
 ### Core Contributions
 1. **Bidirectional Decoder-Level Task Interaction Gate (`BTIUncertaintyTaskGate`)**: Couples slice-level tumor-presence logits back into dense segmentation maps conditioned on pixel Shannon entropy and cross-task alignment (`models/bti_gate.py`).
 2. **Volume-Aware Empty-Slice False-Positive Suppression (`VolumeAwareEmptySliceSuppressionLoss`)**: Combines Batch-Volume Soft Dice, Positive-Slice Dice, Top-$k$ Hard-Negative BCE + MSE on tumor-free axial slices, Balanced Focal BCE, and liver anatomical containment (`losses/vess_loss.py`).
@@ -72,11 +68,6 @@ LiMT-WaveCo-BTI-MTL/
 │   ├── preprocess_slices.py      # Extract [-100, 250] HU 256x256 axial slices
 │   ├── slice_dataset.py          # Cached 2D/2.5D dataset & Fold 3 3D volume preloader
 │   └── volume_utils.py           # Blind predicted-liver 128^3 ROI cropping + CLAHE
-├── docs/
-│   ├── figures/                  # Manuscript figures (11 publication PNGs)
-│   ├── results/                  # Audited CSV tables & per-case Fold 4 results
-│   ├── Supplementary_S1_CLAIM_Checklist_WaveCo_BTI_MTL.docx
-│   └── Supplementary_Table_patient_level_split.xlsx
 ├── losses/
 │   └── vess_loss.py              # VolumeAwareEmptySliceSuppressionLoss
 ├── models/
